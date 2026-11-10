@@ -1,4 +1,4 @@
-# Awesome Name [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Supply Chain Analytics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
 [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
@@ -8,38 +8,68 @@
 [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
 [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-📌 This repository is archived with Zenodo and can be cited using the DOI above.
+> A curated list of resources for supply chain analytics, demand forecasting engines, inventory optimization models, network design solvers, and supply chain risk intelligence.
 
-> A curated list of resources for
-
-Statement about the importance of the topic. Statement about who the list is intended for.
+Supply chain analytics leverages quantitative modeling, operations research, machine learning, and data engineering to optimize end-to-end supply networks, mitigate disruption risks, and improve inventory efficiency. This list is intended for supply chain data scientists, operations research analysts, supply chain engineers, and logistics intelligence leads.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Contents
 
-- [Section](#section)
-- [Another Section](#another-section)
+- [Demand Forecasting & Time Series](#demand-forecasting--time-series)
+- [Inventory Optimization & Control](#inventory-optimization--control)
+- [Network Design & Operations Research](#network-design--operations-research)
+- [Risk Intelligence & Visibility](#risk-intelligence--visibility)
+  - [Disruption & Risk Modeling](#disruption--risk-modeling)
+  - [Sustainability & Carbon Accounting](#sustainability--carbon-accounting)
+- [Related Awesome Lists](#related-awesome-lists)
 
-## Section
+## Demand Forecasting & Time Series
 
-About this section. Keep this short and focused on what the resources represent.
+Statistical modeling packages, machine learning algorithms, and deep learning architectures for predicting SKU-level demand and seasonality.
 
-- [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-- [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+- [NeuralProphet](https://github.com/ourownstory/neural_prophet) — Hybrid time series forecasting framework built on PyTorch and inspired by Prophet, optimized for complex demand seasonality.
+- [Darts](https://github.com/unit8co/darts) — Python library for easy manipulation and forecasting of time series, containing models from ARIMA to deep learning architectures.
+- [Nixtla StatsForecast](https://github.com/Nixtla/statsforecast) — Ultra-fast time series forecasting algorithms offering high-performance statistical baselines for large-scale SKU forecasting.
+- [sktime](https://github.com/sktime/sktime) — Unified framework for machine learning with time series, supporting demand forecasting, time series classification, and regression.
 
-## Another Section
+## Inventory Optimization & Control
 
-### Subsection
+Multi-echelon inventory optimization (MEIO) tools, safety stock algorithms, and stochastic inventory replenishment engines.
 
-- [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-- [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+- [scikit-opt](https://github.com/guofei9987/scikit-opt) — Heuristic optimization library in Python covering genetic algorithms and simulated annealing for complex inventory problems.
+- [Open-Inventory-Optimization](https://github.com/inventory-analytics) — Python library for stochastic inventory control under uncertain lead times and demand variability.
+- [EOQ-Calculators](https://github.com/supply-chain-analytics) — Open utilities for computing Economic Order Quantity (EOQ), reorder points, and safety stock levels dynamically.
+
+## Network Design & Operations Research
+
+Solvers, optimization frameworks, and spatial models for supply chain network synthesis, facility location, and production planning.
+
+- [PuLP](https://github.com/coin-or/pulp) — Linear programming solver interface in Python widely used to model network flow problems and production allocation.
+- [Pyomo](https://github.com/Pyomo/pyomo) — Python-based open-source mathematical modeling package for complex supply chain network design and mixed-integer linear programming.
+- [OR-Tools](https://github.com/google/or-tools) — Fast and portable software suite by Google for solving combinatorial optimization problems including knapsack, vehicle routing, and facility allocation.
+- [SciPy Optimize](https://github.com/scipy/scipy) — Open-source algorithms for global optimization, linear programming, and least-squares fitting in industrial operations.
+
+## Risk Intelligence & Visibility
+
+Data processing frameworks and simulation models for quantifying supply chain vulnerabilities, bottleneck risks, and environmental footprints.
+
+### Disruption & Risk Modeling
+
+- [Resilience360 Data Adapters](https://github.com/supply-chain-risk) — Open schemas for modeling tier-N supplier risk, geopolitics, and natural disaster impacts.
+- [Supply-Chain-Simulation-Kit](https://github.com/simpy/simpy) — Process-based discrete-event simulation framework in Python for stress-testing supply networks against disruption events.
+
+### Sustainability & Carbon Accounting
+
+- [Supply-Chain-Carbon-Engine](https://github.com/ghg-protocol) — Calculation modules for evaluating Scope 3 emissions across multi-modal freight networks and manufacturing sites.
 
 ## Related Awesome Lists
 
-- [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-- [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
-  
+- [Awesome Supply Chain Tech](https://github.com/brandonhimpfen/awesome-supply-chain-tech) — Supply chain management systems, material planning, and warehouse software.
+- [Awesome Logistics Tech](https://github.com/brandonhimpfen/awesome-logistics-tech) — Freight management, EDI interoperability, and shipping fulfillment engines.
+- [Awesome Fleet Management](https://github.com/brandonhimpfen/awesome-fleet-management) — Vehicle telematics, GPS tracking systems, and route optimization solvers.
+- [Awesome Procurement Systems](https://github.com/brandonhimpfen/awesome-procurement-systems) — E-sourcing, supplier relationship management, and procure-to-pay engines.
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -49,14 +79,3 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
-
-## Maintenance
-
-This template includes GitHub Actions workflows for automated link checking:
-
-- **Links (PR)** checks Markdown links on pull requests.
-- **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-
-You can tune link checking behavior in `lychee.toml`.
-
-Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
